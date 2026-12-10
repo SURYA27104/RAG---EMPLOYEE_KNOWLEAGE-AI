@@ -1,0 +1,10 @@
+SAMPLE COMPANY POLICY – FOR DEVELOPMENT TESTING ONLY
+
+Working Hours
+The sample office working hours are 9:00 AM to 6:00 PM, Monday to Friday. Employees should follow the attendance process defined by their department.
+
+Leave Procedure
+Employees should submit leave requests through the employee portal and wait for manager approval before treating the leave as approved. This is sample content and is not a real company policy.
+
+IT Support
+Employees can report a technical issue by creating an IT support ticket. They should include a short issue description and the urgency of the problem.
