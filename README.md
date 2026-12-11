@@ -163,4 +163,4 @@ This project is currently intended for local development and demonstration. It h
 
 ## Author
 
-Developed as an AI and Data Science project.
+Developed as an AI and Machine Learning project.
